@@ -15,5 +15,6 @@ jobs:
     with:
       release: true
       upload_to_gd: true
+      upload_to_server: true
       notify_discord: true
       mod_name: "EntityMessageSocket"
